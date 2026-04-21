@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Environments
+.env
+.env.*
+.venv
+.venv/
+env/
+venv/
+ENV/
+
+# Build & Dist
+build/
+dist/
+*.spec
+
+# Caches
+.pytest_cache/
+.mypy_cache/
+
+# IDE
+.idea/
+.vscode/
+
+# Project specific
+temp/
+output/
+
+# Generated Media / Artifacts
+*.mp4
+*.mp3
+*.wav
+*.avi
+*.mkv
+*_transcript.txt
+*_subtitles.srt
+test_transcript.txt
+
+# OS Files
+.DS_Store
+Thumbs.db

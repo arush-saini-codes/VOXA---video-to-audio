@@ -1,0 +1,1 @@
+"""Styled checkbox card component."""
